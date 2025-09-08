@@ -1,6 +1,7 @@
 import mongoose, { mongo } from "mongoose";
 import jwt from "jsonwebtoken";
 import bcrypt from "bcrypt";
+import mongooseAggregatePaginate from "mongoose-aggregate-paginate-v2";
 const doctor_schema=new mongoose.Schema({
   name: { 
     type: String,
@@ -12,12 +13,19 @@ const doctor_schema=new mongoose.Schema({
      required: true, 
      unique: true 
     },
+    phoneNumber:{
+        type:String,
+        required:true
+    },
   password: {
      type: String, 
      required: true
      }, // hashed
   specialization: String,
   hospital: String, // NEW FIELD
+  role:{
+    type:String
+  },
   avtar:{
     type:String
   }
@@ -56,4 +64,5 @@ doctor_schema.methods.generateRefreshToken = function() {
     { expiresIn: process.env.REFRESH_TOKEN_EXPIRY }
   );
 };
+doctor_schema.plugin(mongooseAggregatePaginate);
 export const Doctor=mongoose.model("Doctor",doctor_schema);

@@ -1,6 +1,7 @@
 import mongoose from "mongoose";
 import jwt from "jsonwebtoken";
 import bcrypt from "bcrypt";
+import mongooseAggregatePaginate from "mongoose-aggregate-paginate-v2";
 const PatientSchema = new mongoose.Schema({
   doctorId: { type: mongoose.Schema.Types.ObjectId, ref: "Doctor", required: true },
   name: { type: String, required: true },
@@ -46,7 +47,7 @@ PatientSchema.methods.generateAccessToken = function() {
   );
 };
 
-
+PatientSchema.plugin(mongooseAggregatePaginate);
 
 
 

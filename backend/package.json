@@ -8,7 +8,7 @@
     "start": "node  --experimental-json-modules src/index.js",
     "dev": "nodemon -r dotenv/config --experimental-json-modules src/index.js",
     "import.recipe": "node --experimental-json-modules src/import.receips.js",
-  "import.ayurveda": "node --experimental-json-modules src/import.ayurveda.js"
+    "import.ayurveda": "node --experimental-json-modules src/import.ayurveda.js"
   },
   "author": "",
   "license": "ISC",
@@ -23,7 +23,8 @@
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^8.18.0",
     "mongoose-aggregate-paginate-v2": "^1.1.4",
-    "multer": "^2.0.2"
+    "multer": "^2.0.2",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "nodemon": "^3.1.10",

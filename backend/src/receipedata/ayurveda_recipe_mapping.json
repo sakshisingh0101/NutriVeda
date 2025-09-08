@@ -171,7 +171,7 @@
   },
   
   {
-    "code": "SS8116",
+    "code": "ASC125",
     "name": "Sweet rice (Meethe chawal)",
     "type": "recipe",
     "ayurveda": {
@@ -184,7 +184,7 @@
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
   {
-    "code": "SS8157",
+    "code": "BFP170",
     "name": "Sour lentils (Khatti dal)",
     "type": "recipe",
     "ayurveda": {
@@ -197,7 +197,7 @@
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
   {
-    "code": "SS8547",
+    "code": "ASC047",
     "name": "Cracked wheat porridge (Meetha dalia)",
     "type": "recipe",
     "ayurveda": {
@@ -210,7 +210,7 @@
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
   {
-    "code": "SS8520",
+    "code": "ASC274",
     "name": "Carrot and spinach raita",
     "type": "recipe",
     "ayurveda": {
@@ -223,7 +223,7 @@
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
   {
-    "code": "SS8591",
+    "code": "ASC111",
     "name": "Potato stuffed poori (Aloo ki poori)",
     "type": "recipe",
     "ayurveda": {
@@ -236,7 +236,7 @@
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
   {
-    "code": "SS8166",
+    "code": "ASC016",
     "name": "Banana milkshake (Kele milkshake)",
     "type": "recipe",
     "ayurveda": {
@@ -249,7 +249,7 @@
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
   {
-    "code": "SS8179",
+    "code": "ASC017",
     "name": "Mango milkshake (Aam milkshake)",
     "type": "recipe",
     "ayurveda": {
@@ -262,7 +262,7 @@
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
   {
-    "code": "SS8188",
+    "code": "ASC018",
     "name": "Pineapple milkshake (Ananas milkshake)",
     "type": "recipe",
     "ayurveda": {
@@ -275,7 +275,7 @@
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
   {
-    "code": "SS8568",
+    "code": "BFP257",
     "name": "Spinach and potato (Palak aloo)",
     "type": "recipe",
     "ayurveda": {
@@ -288,7 +288,7 @@
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
   {
-    "code": "SS8572",
+    "code": "BFP276",
     "name": "Cauliflower, pea and potato bhujia",
     "type": "recipe",
     "ayurveda": {
@@ -301,7 +301,7 @@
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
   {
-    "code": "SS8582",
+    "code": "BFP289",
     "name": "Potato nests",
     "type": "recipe",
     "ayurveda": {
@@ -314,7 +314,7 @@
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
   {
-    "code": "SS8586",
+    "code": "BFP539",
     "name": "Potato ajwaines",
     "type": "recipe",
     "ayurveda": {
@@ -327,7 +327,7 @@
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
   {
-    "code": "SS8532",
+    "code": "ASC261",
     "name": "Mixed fruit and vegetable salad",
     "type": "recipe",
     "ayurveda": {
@@ -340,7 +340,7 @@
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
   {
-    "code": "SS8536",
+    "code": "ASC255",
     "name": "Pasta salad",
     "type": "recipe",
     "ayurveda": {

@@ -4,7 +4,7 @@ import mongoose from "mongoose";
 import dotenv from "dotenv";
 
 import dbconnect from "./db/index.js";
-import { Recipe } from "./models/receipe.models";
+import { Recipe } from "./models/receipe.models.js";
 
 dotenv.config({ path: "./.env" });
 
@@ -23,7 +23,8 @@ const importRecipes = async () => {
 
     // 3️⃣ Map Excel rows to Recipe documents
     const recipes = rawData.map(row => ({
-      recipe_name: row["recipe_name"],
+      recipe_code:row["food_code"],
+      recipe_name: row["food_name"],
       nutrients: {
         energy_kcal: row["energy_kcal"] || 0,
         protein_g: row["protein_g"] || 0,

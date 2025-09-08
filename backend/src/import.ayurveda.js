@@ -2,7 +2,7 @@ import fs from "fs";
 import mongoose from "mongoose";
 import dotenv from "dotenv";
 import dbconnect from "./db/index.js";
-import { AyurvedaMap } from "./models/ayurveda_map.model.js";
+import { AyurvedaMap } from "./models/ayurveda_map.models.js";
 
 dotenv.config();
 

@@ -6,7 +6,9 @@
   "type": "module",
   "scripts": {
     "start": "node  --experimental-json-modules src/index.js",
-    "dev": "nodemon -r dotenv/config --experimental-json-modules src/index.js"
+    "dev": "nodemon -r dotenv/config --experimental-json-modules src/index.js",
+    "import.recipe": "node --experimental-json-modules src/import.receips.js",
+  "import.ayurveda": "node --experimental-json-modules src/import.ayurveda.js"
   },
   "author": "",
   "license": "ISC",

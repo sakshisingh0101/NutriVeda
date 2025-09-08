@@ -1,1 +1,1 @@
-export const db_name= "map2fix"
+export const db_name= "nutriVeda"

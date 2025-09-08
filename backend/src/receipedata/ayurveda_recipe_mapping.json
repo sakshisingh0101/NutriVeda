@@ -1,0 +1,359 @@
+[
+  {
+    "code": "ASC001",
+    "name": "Hot tea (Garam Chai)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": [
+        "Katu",
+        "Tikta"
+      ],
+      "virya": "Ushna",
+      "guna": [
+        "Laghu",
+        "Ruksha"
+      ],
+      "doshaImpact": [
+        "Kapha\u2193",
+        "Vata\u2191"
+      ]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T16:14:09.156791"
+  },
+  {
+    "code": "ASC005",
+    "name": "Raw mango drink (Aam panna)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": [
+        "Amla",
+        "Madhura"
+      ],
+      "virya": "Sheeta",
+      "guna": [
+        "Laghu"
+      ],
+      "doshaImpact": [
+        "Pitta\u2193",
+        "Vata\u2193"
+      ]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T16:14:09.156805"
+  },
+  {
+    "code": "ASC008",
+    "name": "Lemonade",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": [
+        "Amla",
+        "Madhura"
+      ],
+      "virya": "Sheeta",
+      "guna": [
+        "Laghu"
+      ],
+      "doshaImpact": [
+        "Pitta\u2193"
+      ]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T16:14:09.156807"
+  },
+  {
+    "code": "ASC010",
+    "name": "Cumin infused water (Jeere ka pani)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": [
+        "Katu",
+        "Tikta"
+      ],
+      "virya": "Ushna",
+      "guna": [
+        "Laghu",
+        "Ruksha"
+      ],
+      "doshaImpact": [
+        "Vata\u2193",
+        "Kapha\u2193"
+      ]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T16:14:09.156810"
+  },
+  {
+    "code": "ASC012",
+    "name": "Summer cooler",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": [
+        "Madhura"
+      ],
+      "virya": "Sheeta",
+      "guna": [
+        "Snigdha"
+      ],
+      "doshaImpact": [
+        "Pitta\u2193"
+      ]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T16:14:09.156813"
+  },
+  
+  {
+    "code": "ASC249",
+    "name": "Tomato onion raita (Tamatar aur pyaz ka raita)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Madhura", "Amla", "Katu"],
+      "virya": "Shita",
+      "guna": ["Laghu", "Snigdha"],
+      "doshaImpact": ["Pitta↓", "Vata↓", "Kapha↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:50:00.000Z"
+  },
+  {
+    "code": "ASC250",
+    "name": "Peanut raita (Mungfali ka raita)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Madhura", "Kashaya"],
+      "virya": "Ushna",
+      "guna": ["Guru", "Snigdha"],
+      "doshaImpact": ["Vata↓", "Pitta↑", "Kapha↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:50:00.000Z"
+  },
+  {
+    "code": "ASC251",
+    "name": "Sprouted moong raita",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Madhura", "Kashaya"],
+      "virya": "Shita",
+      "guna": ["Laghu", "Ruksha"],
+      "doshaImpact": ["Pitta↓", "Kapha↓", "Vata↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:50:00.000Z"
+  },
+  {
+    "code": "ASC253",
+    "name": "Cucumber raita (Kheere ka raita)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Madhura", "Tikta"],
+      "virya": "Shita",
+      "guna": ["Laghu", "Snigdha"],
+      "doshaImpact": ["Pitta↓", "Kapha↑", "Vata↓"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:50:00.000Z"
+  },
+  {
+    "code": "ASC256",
+    "name": "Potato raita (Aloo ka raita)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Madhura", "Lavana"],
+      "virya": "Ushna",
+      "guna": ["Guru", "Snigdha"],
+      "doshaImpact": ["Vata↓", "Kapha↑", "Pitta↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:50:00.000Z"
+  },
+  
+  {
+    "code": "SS8116",
+    "name": "Sweet rice (Meethe chawal)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Madhura"],
+      "virya": "Shita",
+      "guna": ["Guru", "Snigdha"],
+      "doshaImpact": ["Vata↓", "Pitta↑", "Kapha↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:30:00.000Z"
+  },
+  {
+    "code": "SS8157",
+    "name": "Sour lentils (Khatti dal)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Amla", "Madhura"],
+      "virya": "Ushna",
+      "guna": ["Laghu", "Ruksha"],
+      "doshaImpact": ["Kapha↓", "Pitta↑", "Vata↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:30:00.000Z"
+  },
+  {
+    "code": "SS8547",
+    "name": "Cracked wheat porridge (Meetha dalia)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Madhura"],
+      "virya": "Shita",
+      "guna": ["Guru", "Snigdha"],
+      "doshaImpact": ["Vata↓", "Pitta↑", "Kapha↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:30:00.000Z"
+  },
+  {
+    "code": "SS8520",
+    "name": "Carrot and spinach raita",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Madhura", "Tikta", "Amla"],
+      "virya": "Shita",
+      "guna": ["Laghu", "Snigdha"],
+      "doshaImpact": ["Pitta↓", "Vata↓", "Kapha↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:30:00.000Z"
+  },
+  {
+    "code": "SS8591",
+    "name": "Potato stuffed poori (Aloo ki poori)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Madhura", "Lavana"],
+      "virya": "Ushna",
+      "guna": ["Guru", "Snigdha"],
+      "doshaImpact": ["Vata↓", "Pitta↑", "Kapha↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:30:00.000Z"
+  },
+  {
+    "code": "SS8166",
+    "name": "Banana milkshake (Kele milkshake)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Madhura"],
+      "virya": "Shita",
+      "guna": ["Guru", "Snigdha"],
+      "doshaImpact": ["Vata↓", "Pitta↑", "Kapha↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:30:00.000Z"
+  },
+  {
+    "code": "SS8179",
+    "name": "Mango milkshake (Aam milkshake)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Madhura", "Amla"],
+      "virya": "Ushna",
+      "guna": ["Guru", "Snigdha"],
+      "doshaImpact": ["Vata↓", "Kapha↑", "Pitta↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:30:00.000Z"
+  },
+  {
+    "code": "SS8188",
+    "name": "Pineapple milkshake (Ananas milkshake)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Amla", "Madhura"],
+      "virya": "Ushna",
+      "guna": ["Laghu", "Snigdha"],
+      "doshaImpact": ["Pitta↑", "Kapha↑", "Vata↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:30:00.000Z"
+  },
+  {
+    "code": "SS8568",
+    "name": "Spinach and potato (Palak aloo)",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Tikta", "Kashaya", "Madhura"],
+      "virya": "Shita",
+      "guna": ["Laghu", "Snigdha"],
+      "doshaImpact": ["Pitta↓", "Vata↓", "Kapha↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:30:00.000Z"
+  },
+  {
+    "code": "SS8572",
+    "name": "Cauliflower, pea and potato bhujia",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Katu", "Tikta", "Madhura"],
+      "virya": "Ushna",
+      "guna": ["Laghu", "Ruksha"],
+      "doshaImpact": ["Kapha↓", "Vata↑", "Pitta↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:30:00.000Z"
+  },
+  {
+    "code": "SS8582",
+    "name": "Potato nests",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Madhura", "Lavana"],
+      "virya": "Ushna",
+      "guna": ["Guru", "Snigdha"],
+      "doshaImpact": ["Vata↓", "Kapha↑", "Pitta↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:30:00.000Z"
+  },
+  {
+    "code": "SS8586",
+    "name": "Potato ajwaines",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Katu", "Madhura"],
+      "virya": "Ushna",
+      "guna": ["Laghu", "Ruksha"],
+      "doshaImpact": ["Kapha↓", "Vata↓", "Pitta↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:30:00.000Z"
+  },
+  {
+    "code": "SS8532",
+    "name": "Mixed fruit and vegetable salad",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Madhura", "Amla", "Tikta"],
+      "virya": "Shita",
+      "guna": ["Laghu", "Snigdha"],
+      "doshaImpact": ["Pitta↓", "Vata↑", "Kapha↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:30:00.000Z"
+  },
+  {
+    "code": "SS8536",
+    "name": "Pasta salad",
+    "type": "recipe",
+    "ayurveda": {
+      "rasa": ["Madhura", "Lavana"],
+      "virya": "Ushna",
+      "guna": ["Guru", "Snigdha"],
+      "doshaImpact": ["Vata↓", "Kapha↑", "Pitta↑"]
+    },
+    "source": "manual",
+    "updatedAt": "2025-09-08T18:30:00.000Z"
+  }
+
+
+
+
+]

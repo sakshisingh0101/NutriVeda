@@ -6,6 +6,7 @@ const doctor_schema=new mongoose.Schema({
     type: String,
      required: true
     },
+
   email: { 
     type: String,
      required: true, 
@@ -17,7 +18,10 @@ const doctor_schema=new mongoose.Schema({
      }, // hashed
   specialization: String,
   hospital: String, // NEW FIELD
-  createdAt: { type: Date, default: Date.now }
+  avtar:{
+    type:String
+  }
+//   createdAt: { type: Date, default: Date.now }
 },{timestamps:true})
 doctor_schema.pre("save", async function(next) {
   if (!this.isModified("password")) return next;

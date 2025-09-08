@@ -11,12 +11,12 @@ const RecipeSchema = new mongoose.Schema({
     fat_g: Number,
     fiber_g: Number
   },
-  ingredients: [{
-    ingredient_code: String,
-    ingredient_name: String,
-    quantity: Number,
-    unit: String
-  }],
+//   ingredients: [{
+//     ingredient_code: String,
+//     ingredient_name: String,
+//     quantity: Number,
+//     unit: String
+//   }],
   ayurveda: {
     rasa: [String],
     virya: String,

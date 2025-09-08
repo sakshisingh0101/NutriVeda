@@ -23,7 +23,7 @@ const PatientSchema = new mongoose.Schema({
   mealFrequency: String,
   healthCondition: [String],
   prakriti: [String],            // Ayurvedic constitution
-  caloricNeed: Number,
+//   caloricNeed: Number,
   createdAt: { type: Date, default: Date.now }
 });
 PatientSchema.pre("save", async function(next) {

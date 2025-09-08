@@ -4,12 +4,12 @@ import mongoose from "mongoose";
 import dotenv from "dotenv";
 
 import dbconnect from "./db/index.js";
-import { Recipe } from "./models/Recipe.js";
+import { Recipe } from "./models/receipe.models";
 
 dotenv.config({ path: "./.env" });
 
 // Path to your Excel file
-const EXCEL_FILE_PATH = "C:\Users\Admin\Desktop\SIH_PROJECT_BACKEND\backend\src\receipedata\INDB.xlsx";
+const EXCEL_FILE_PATH = "C:/Users/Admin/Desktop/SIH_PROJECT_BACKEND/backend/src/receipedata/INDB.xlsx";
 
 const importRecipes = async () => {
   try {

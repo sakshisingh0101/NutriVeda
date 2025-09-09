@@ -11,6 +11,7 @@ const AyurvedaMapSchema = new mongoose.Schema({
     guna: [String],
     doshaImpact: [String]
   },
+  suitable_meals: [String], 
   source: String,         // "manual", "derived", etc.
   updatedAt: Date
 });

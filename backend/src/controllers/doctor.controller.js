@@ -5,6 +5,8 @@ import { Report } from "../models/issue_report_model.js";
 import { uploadOnCloudinary } from "../utils/cloudinary.js";
 import { Doctor } from "../models/doctor.models.js";
 import { Patient } from "../models/patient.models.js";
+import { DietChart } from "../models/dietchart.models.js";
+
 
 const registerUser = asyncHandler(async(req,res)=>{
     // username email password name role fields check 
@@ -102,8 +104,31 @@ const loginUser = asyncHandler(async(req,res)=>{
 
 })
 
-const createPatient = asyncHandler(async(req,res,next)=>{
-    const {
+import asyncHandler from "../utils/asyncHandler.js";
+import { Patient } from "../models/patient.models.js";
+import { ApiError } from "../utils/ApiError.js";
+import { ApiResponse } from "../utils/ApiResponse.js";
+
+function calculateCalories({ gender, age, height_cm, weight_kg }) {
+  if (!height_cm || !weight_kg || !age || !gender) return null;
+
+  let bmr;
+  if (gender === "Male") {
+    bmr = 10 * weight_kg + 6.25 * height_cm - 5 * age + 5;
+  } else if (gender === "Female") {
+    bmr = 10 * weight_kg + 6.25 * height_cm - 5 * age - 161;
+  } else {
+    // fallback for "Other"
+    bmr = 10 * weight_kg + 6.25 * height_cm - 5 * age;
+  }
+
+  // light activity multiplier
+  const calories = Math.round(bmr * 1.3);
+  return calories;
+}
+
+export const createPatient = asyncHandler(async (req, res, next) => {
+  const {
     name,
     age,
     password,
@@ -133,6 +158,9 @@ const createPatient = asyncHandler(async(req,res,next)=>{
     throw new ApiError(400, "Phone number already registered");
   }
 
+  // calculate calories
+  const caloricNeed = calculateCalories({ gender, age, height_cm, weight_kg });
+
   const patient = await Patient.create({
     doctorId: req.user._id,
     name,
@@ -147,20 +175,19 @@ const createPatient = asyncHandler(async(req,res,next)=>{
     waterIntake,
     mealFrequency,
     healthCondition,
-    prakriti
-  }).select(" - password");
+    prakriti,
+    caloricNeed
+  });
 
   if (!patient) {
     throw new ApiError(500, "Patient creation failed");
   }
 
-//   const patientData = patient.toObject();
-//   delete patientData.password;
-
   return res
     .status(201)
-    .json(new ApiResponse(201, "Patient created successfully", { patient: patient }));
-})
+    .json(new ApiResponse(201, "Patient created successfully", { patient }));
+});
+
 
 const getPatientById = asyncHandler(async (req, res) => {
   const { id } = req.params;
@@ -182,6 +209,111 @@ export const getPatients = asyncHandler(async (req, res) => {
   return res.status(200).json(new ApiResponse(200, "Patients retrieved successfully", { patients }));
 });
 
-export {registerUser,loginUser,createPatient,getPatientById,getPatients}
+
+
+// helper: pick random item
+function pickRandom(arr) {
+  return arr[Math.floor(Math.random() * arr.length)];
+}
+
+// helper: aggregate nutrients
+function addNutrients(total, nutrients) {
+  for (const key in nutrients) {
+    total[key] = (total[key] || 0) + (nutrients[key] || 0);
+  }
+  return total;
+}
+
+// helper: aggregate ayurveda tags
+function addAyurveda(summary, ayurveda) {
+  if (!ayurveda) return summary;
+
+  if (ayurveda.rasa) {
+    summary.rasa.push(...ayurveda.rasa);
+  }
+  if (ayurveda.guna) {
+    summary.guna.push(...ayurveda.guna);
+  }
+  if (ayurveda.doshaImpact) {
+    summary.doshaImpact.push(...ayurveda.doshaImpact);
+  }
+  return summary;
+}
+
+ const generateDietChart = asyncHandler(async (req, res) => {
+  const { patientId } = req.params;
+
+  const patient = await Patient.findById(patientId);
+  if (!patient) throw new ApiError(404, "Patient not found");
+
+  // fetch all recipes with Ayurveda tags
+  const recipes = await Recipe.find({ "ayurveda.rasa.0": { $exists: true } });
+
+  if (!recipes || recipes.length === 0) {
+    throw new ApiError(404, "No Ayurvedic recipes found");
+  }
+
+  // group by suitable meal
+  const grouped = { Breakfast: [], Lunch: [], Dinner: [], Snack: [] };
+  recipes.forEach(r => {
+    (r.suitable_meals || []).forEach(meal => {
+      if (grouped[meal]) grouped[meal].push(r);
+    });
+  });
+
+  // build 7-day diet
+  const diet = [];
+  let totalNutrients = {};
+  let ayurvedaSummary = { rasa: [], guna: [], doshaImpact: [] };
+
+  for (let day = 1; day <= 7; day++) {
+    ["Breakfast", "Lunch", "Dinner"].forEach(slot => {
+      const pool = grouped[slot]?.length ? grouped[slot] : recipes;
+      const recipe = pickRandom(pool);
+
+      diet.push({
+        slot: `${slot} - Day ${day}`,
+        recipe_code: recipe.recipe_code,
+        recipe_name: recipe.recipe_name,
+        nutrients: recipe.nutrients,
+        ayurveda: recipe.ayurveda,
+        notes: `Selected for ${slot}`
+      });
+
+      totalNutrients = addNutrients(totalNutrients, recipe.nutrients);
+      ayurvedaSummary = addAyurveda(ayurvedaSummary, recipe.ayurveda);
+    });
+
+    // optional Snack slot
+    if (grouped.Snack.length) {
+      const recipe = pickRandom(grouped.Snack);
+      diet.push({
+        slot: `Snack - Day ${day}`,
+        recipe_code: recipe.recipe_code,
+        recipe_name: recipe.recipe_name,
+        nutrients: recipe.nutrients,
+        ayurveda: recipe.ayurveda,
+        notes: "Selected for Snack"
+      });
+
+      totalNutrients = addNutrients(totalNutrients, recipe.nutrients);
+      ayurvedaSummary = addAyurveda(ayurvedaSummary, recipe.ayurveda);
+    }
+  }
+
+  const chart = await DietChart.create({
+    patientId,
+    dateCreated: new Date(),
+    meals: diet,
+    totalNutrients,
+    ayurvedaSummary
+  });
+
+  return res
+    .status(201)
+    .json(new ApiResponse(201, "Diet chart generated", { chart }));
+});
+
+export {registerUser,loginUser,createPatient,getPatientById,getPatients,generateDietChart}
 
 

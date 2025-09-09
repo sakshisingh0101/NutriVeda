@@ -4,20 +4,12 @@
     "name": "Hot tea (Garam Chai)",
     "type": "recipe",
     "ayurveda": {
-      "rasa": [
-        "Katu",
-        "Tikta"
-      ],
+      "rasa": ["Katu", "Tikta"],
       "virya": "Ushna",
-      "guna": [
-        "Laghu",
-        "Ruksha"
-      ],
-      "doshaImpact": [
-        "Kapha\u2193",
-        "Vata\u2191"
-      ]
+      "guna": ["Laghu", "Ruksha"],
+      "doshaImpact": ["Kapha↓", "Vata↑"]
     },
+    "suitable_meals": ["Breakfast", "Snack"],
     "source": "manual",
     "updatedAt": "2025-09-08T16:14:09.156791"
   },
@@ -26,19 +18,12 @@
     "name": "Raw mango drink (Aam panna)",
     "type": "recipe",
     "ayurveda": {
-      "rasa": [
-        "Amla",
-        "Madhura"
-      ],
+      "rasa": ["Amla", "Madhura"],
       "virya": "Sheeta",
-      "guna": [
-        "Laghu"
-      ],
-      "doshaImpact": [
-        "Pitta\u2193",
-        "Vata\u2193"
-      ]
+      "guna": ["Laghu"],
+      "doshaImpact": ["Pitta↓", "Vata↓"]
     },
+    "suitable_meals": ["Lunch", "Snack", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T16:14:09.156805"
   },
@@ -47,18 +32,12 @@
     "name": "Lemonade",
     "type": "recipe",
     "ayurveda": {
-      "rasa": [
-        "Amla",
-        "Madhura"
-      ],
+      "rasa": ["Amla", "Madhura"],
       "virya": "Sheeta",
-      "guna": [
-        "Laghu"
-      ],
-      "doshaImpact": [
-        "Pitta\u2193"
-      ]
+      "guna": ["Laghu"],
+      "doshaImpact": ["Pitta↓"]
     },
+    "suitable_meals": ["Breakfast", "Snack", "Lunch"],
     "source": "manual",
     "updatedAt": "2025-09-08T16:14:09.156807"
   },
@@ -67,20 +46,12 @@
     "name": "Cumin infused water (Jeere ka pani)",
     "type": "recipe",
     "ayurveda": {
-      "rasa": [
-        "Katu",
-        "Tikta"
-      ],
+      "rasa": ["Katu", "Tikta"],
       "virya": "Ushna",
-      "guna": [
-        "Laghu",
-        "Ruksha"
-      ],
-      "doshaImpact": [
-        "Vata\u2193",
-        "Kapha\u2193"
-      ]
+      "guna": ["Laghu", "Ruksha"],
+      "doshaImpact": ["Vata↓", "Kapha↓"]
     },
+    "suitable_meals": ["Breakfast", "Lunch", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T16:14:09.156810"
   },
@@ -89,21 +60,15 @@
     "name": "Summer cooler",
     "type": "recipe",
     "ayurveda": {
-      "rasa": [
-        "Madhura"
-      ],
+      "rasa": ["Madhura"],
       "virya": "Sheeta",
-      "guna": [
-        "Snigdha"
-      ],
-      "doshaImpact": [
-        "Pitta\u2193"
-      ]
+      "guna": ["Snigdha"],
+      "doshaImpact": ["Pitta↓"]
     },
+    "suitable_meals": ["Lunch", "Snack"],
     "source": "manual",
     "updatedAt": "2025-09-08T16:14:09.156813"
   },
-  
   {
     "code": "ASC249",
     "name": "Tomato onion raita (Tamatar aur pyaz ka raita)",
@@ -114,6 +79,7 @@
       "guna": ["Laghu", "Snigdha"],
       "doshaImpact": ["Pitta↓", "Vata↓", "Kapha↑"]
     },
+    "suitable_meals": ["Lunch", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:50:00.000Z"
   },
@@ -127,6 +93,7 @@
       "guna": ["Guru", "Snigdha"],
       "doshaImpact": ["Vata↓", "Pitta↑", "Kapha↑"]
     },
+    "suitable_meals": ["Lunch", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:50:00.000Z"
   },
@@ -140,6 +107,7 @@
       "guna": ["Laghu", "Ruksha"],
       "doshaImpact": ["Pitta↓", "Kapha↓", "Vata↑"]
     },
+    "suitable_meals": ["Lunch", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:50:00.000Z"
   },
@@ -153,6 +121,7 @@
       "guna": ["Laghu", "Snigdha"],
       "doshaImpact": ["Pitta↓", "Kapha↑", "Vata↓"]
     },
+    "suitable_meals": ["Lunch", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:50:00.000Z"
   },
@@ -166,10 +135,10 @@
       "guna": ["Guru", "Snigdha"],
       "doshaImpact": ["Vata↓", "Kapha↑", "Pitta↑"]
     },
+    "suitable_meals": ["Lunch", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:50:00.000Z"
   },
-  
   {
     "code": "ASC125",
     "name": "Sweet rice (Meethe chawal)",
@@ -180,6 +149,7 @@
       "guna": ["Guru", "Snigdha"],
       "doshaImpact": ["Vata↓", "Pitta↑", "Kapha↑"]
     },
+    "suitable_meals": ["Lunch", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
@@ -193,6 +163,7 @@
       "guna": ["Laghu", "Ruksha"],
       "doshaImpact": ["Kapha↓", "Pitta↑", "Vata↑"]
     },
+    "suitable_meals": ["Lunch", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
@@ -206,6 +177,7 @@
       "guna": ["Guru", "Snigdha"],
       "doshaImpact": ["Vata↓", "Pitta↑", "Kapha↑"]
     },
+    "suitable_meals": ["Breakfast"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
@@ -219,6 +191,7 @@
       "guna": ["Laghu", "Snigdha"],
       "doshaImpact": ["Pitta↓", "Vata↓", "Kapha↑"]
     },
+    "suitable_meals": ["Lunch", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
@@ -232,6 +205,7 @@
       "guna": ["Guru", "Snigdha"],
       "doshaImpact": ["Vata↓", "Pitta↑", "Kapha↑"]
     },
+    "suitable_meals": ["Lunch"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
@@ -245,6 +219,7 @@
       "guna": ["Guru", "Snigdha"],
       "doshaImpact": ["Vata↓", "Pitta↑", "Kapha↑"]
     },
+    "suitable_meals": ["Breakfast", "Snack"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
@@ -258,6 +233,7 @@
       "guna": ["Guru", "Snigdha"],
       "doshaImpact": ["Vata↓", "Kapha↑", "Pitta↑"]
     },
+    "suitable_meals": ["Breakfast", "Snack"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
@@ -271,6 +247,7 @@
       "guna": ["Laghu", "Snigdha"],
       "doshaImpact": ["Pitta↑", "Kapha↑", "Vata↑"]
     },
+    "suitable_meals": ["Breakfast", "Snack"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
@@ -284,6 +261,7 @@
       "guna": ["Laghu", "Snigdha"],
       "doshaImpact": ["Pitta↓", "Vata↓", "Kapha↑"]
     },
+    "suitable_meals": ["Lunch", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
@@ -297,6 +275,7 @@
       "guna": ["Laghu", "Ruksha"],
       "doshaImpact": ["Kapha↓", "Vata↑", "Pitta↑"]
     },
+    "suitable_meals": ["Lunch", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
@@ -310,6 +289,7 @@
       "guna": ["Guru", "Snigdha"],
       "doshaImpact": ["Vata↓", "Kapha↑", "Pitta↑"]
     },
+    "suitable_meals": ["Snack", "Lunch"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
@@ -323,6 +303,7 @@
       "guna": ["Laghu", "Ruksha"],
       "doshaImpact": ["Kapha↓", "Vata↓", "Pitta↑"]
     },
+    "suitable_meals": ["Lunch", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
@@ -336,6 +317,7 @@
       "guna": ["Laghu", "Snigdha"],
       "doshaImpact": ["Pitta↓", "Vata↑", "Kapha↑"]
     },
+    "suitable_meals": ["Lunch", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:30:00.000Z"
   },
@@ -349,11 +331,8 @@
       "guna": ["Guru", "Snigdha"],
       "doshaImpact": ["Vata↓", "Kapha↑", "Pitta↑"]
     },
+    "suitable_meals": ["Lunch", "Dinner"],
     "source": "manual",
     "updatedAt": "2025-09-08T18:30:00.000Z"
   }
-
-
-
-
 ]

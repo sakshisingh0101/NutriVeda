@@ -1,3 +1,4 @@
+import mongoose from "mongoose";
 const DietChartSchema = new mongoose.Schema({
   patientId: { type: mongoose.Schema.Types.ObjectId, ref: "Patient" },
   dateCreated: Date,
@@ -12,4 +13,4 @@ const DietChartSchema = new mongoose.Schema({
   totalNutrients: Object,
   ayurvedaSummary: Object
 });
-const DietChart = mongoose.model("DietChart", DietChartSchema);
+export const DietChart = mongoose.model("DietChart", DietChartSchema);

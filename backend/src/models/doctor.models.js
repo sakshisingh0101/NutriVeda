@@ -15,7 +15,8 @@ const doctor_schema=new mongoose.Schema({
     },
     phoneNumber:{
         type:String,
-        required:true
+        required:true,
+        unique:true
     },
   password: {
      type: String, 
@@ -27,6 +28,9 @@ const doctor_schema=new mongoose.Schema({
     type:String
   },
   avtar:{
+    type:String
+  },
+  refreshToken:{
     type:String
   }
 //   createdAt: { type: Date, default: Date.now }
@@ -46,10 +50,11 @@ doctor_schema.methods.generateAccessToken = function() {
     {
       _id: this._id,
       email: this.email,
+      phoneNumber:this.phoneNumber
     
     },
-    process.env.ACCESS_TOKEN_SECRET,
-    { expiresIn: process.env.ACCESS_TOKEN_EXPIRY }
+    process.env.ACCESS_TOKEN_SECRET_DOCTOR,
+    { expiresIn: process.env.ACCESS_TOKEN_EXPIRY_DOCTOR }
   );
 };
 
@@ -58,10 +63,11 @@ doctor_schema.methods.generateRefreshToken = function() {
     {
       _id: this._id,
       email: this.email,
+      phoneNumber:this.phoneNumber
       
     },
-    process.env.REFRESH_TOKEN_SECRET,
-    { expiresIn: process.env.REFRESH_TOKEN_EXPIRY }
+    process.env.REFRESH_TOKEN_SECRET_DOCTOR,
+    { expiresIn: process.env.REFRESH_TOKEN_EXPIRY_DOCTOR }
   );
 };
 doctor_schema.plugin(mongooseAggregatePaginate);

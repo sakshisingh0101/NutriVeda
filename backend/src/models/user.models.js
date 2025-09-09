@@ -55,8 +55,8 @@ userSchema.methods.generateAccessToken = function() {
       email: this.email,
       userName: this.userName,
     },
-    process.env.ACCESS_TOKEN_SECRET,
-    { expiresIn: process.env.ACCESS_TOKEN_EXPIRY }
+    process.env.ACCESS_TOKEN_SECRET_USER,
+    { expiresIn: process.env.ACCESS_TOKEN_EXPIRY_USER }
   );
 };
 
@@ -67,8 +67,8 @@ userSchema.methods.generateRefreshToken = function() {
       email: this.email,
       userName: this.userName,
     },
-    process.env.REFRESH_TOKEN_SECRET,
-    { expiresIn: process.env.REFRESH_TOKEN_EXPIRY }
+    process.env.REFRESH_TOKEN_SECRET_USER,
+    { expiresIn: process.env.REFRESH_TOKEN_EXPIRY_USER }
   );
 };
 

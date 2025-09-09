@@ -30,4 +30,6 @@ app.use(cookieParser())
 // import reportRouter from './routes/report.routes.js';
 // app.use("/api/v1/users",userRouter)
 // app.use("api/v1/reports",reportRouter)
+import doctorRouter from './routes/doctor.routes.js';
+app.use("/api/v1/doctors",doctorRouter)
 export {app}
